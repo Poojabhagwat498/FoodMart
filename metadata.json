@@ -1,0 +1,6 @@
+{
+  "name": "FoodMart",
+  "description": "A premium, organic grocery marketplace and management panel featuring rich shopping, user profiles, product discovery, and admin workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
